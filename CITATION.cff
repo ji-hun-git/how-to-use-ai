@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use how-to-use-ai, please cite it as below."
+title: "how-to-use-ai: an evidence-based guide and Agent Skills for reliable work with AI assistants"
+authors:
+  - family-names: Chae
+    given-names: Jihun
+    affiliation: "KAIST Graduate School of Culture Technology"
+    email: chaejihun@kaist.ac.kr
+date-released: 2026-11-09
+version: "1.2.0"
+url: "https://github.com/ji-hun-git/how-to-use-ai"
+repository-code: "https://github.com/ji-hun-git/how-to-use-ai"
+license: MIT
+keywords:
+  - prompt engineering
+  - hallucination
+  - sycophancy
+  - verification
+  - agent skills
+  - evaluation

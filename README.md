@@ -266,3 +266,12 @@ Reports of wrong or outdated claims, broken links and skills that misfire are we
 ## License
 
 [MIT](LICENSE). Rights to external material quoted or summarized remain with the original authors.
+
+## Related repositories
+
+Other public repositories by the same author:
+
+- [ai-agent-building-kit](https://github.com/ji-hun-git/ai-agent-building-kit): a dependency-free agent harness with an eval gate (`pass^k`) and a red-team benchmark on real models.
+- [agent-white-hat](https://github.com/ji-hun-git/agent-white-hat): a local scanner and guard for repositories, skills, MCP servers and packages that AI agents open, with held-out evaluations and exact confidence intervals.
+- [ethical-research](https://github.com/ji-hun-git/ethical-research): a research-integrity assistant, benchmarked with a three-vendor LLM judge jury.
+- [universe-25-simulation](https://github.com/ji-hun-git/universe-25-simulation): an agent-based simulation of Calhoun's Universe 25, with preregistered play-detector validation.
