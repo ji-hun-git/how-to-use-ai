@@ -9,6 +9,12 @@ It works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini and Antigravity
 > [!NOTE]
 > Research is current to November 9, 2026. Figures measured on older models are labeled as historical. See [Updates](#updates).
 
+<p align="center">
+  <img src="assets/demo.gif" width="100%" alt="Terminal recording of how-to-use-ai: scripts/validate.py checks the skills, plugin manifests and internal links and reports OK, ls lists the ten skills, and the front matter of the verify-claims skill is shown."/>
+</p>
+
+<p align="center"><sub>Recorded terminal run: <code>scripts/validate.py</code> passes, then the ten skills and the <code>verify-claims</code> skill.</sub></p>
+
 ## What a skill changes
 
 The same request, answered by the same model with and without a skill. These are unedited excerpts from the evaluation (Claude Sonnet, run 1); the [full answers](evals/results/2026-11-09-round4-hard-suite/raw.jsonl) are published.
