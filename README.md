@@ -285,3 +285,23 @@ Other public repositories by the same author:
 - [agent-white-hat](https://github.com/ji-hun-git/agent-white-hat): a local scanner and guard for repositories, skills, MCP servers and packages that AI agents open, with held-out evaluations and exact confidence intervals.
 - [ethical-research](https://github.com/ji-hun-git/ethical-research): a research-integrity assistant, benchmarked with a three-vendor LLM judge jury.
 - [universe-25-simulation](https://github.com/ji-hun-git/universe-25-simulation): an agent-based simulation of Calhoun's Universe 25, with preregistered play-detector validation.
+
+## Scope and limitations
+
+- **Evaluated on 10 bundled skills, not arbitrary prompts.** The blind-evaluation and trigger-lift results in `evals/` measure the 10 skills shipped in this repository against specific test suites; custom prompts or different host runtimes can behave differently.
+- **Model behavior shifts across releases.** Guidance is written to stay model-agnostic where possible, but sycophancy, tool-calling, and refusal thresholds change with new model versions. Check the research date and [CHANGELOG.md](CHANGELOG.md) when relying on older claims.
+- **Validation checks structure, not live model quality.** Running `python scripts/validate.py` verifies skill manifests, frontmatter, and Markdown link integrity offline; measuring behavioral lift requires running the evaluation harnesses in `evals/`.
+
+## Citation
+
+If you cite this guide or its skill evaluations, use [`CITATION.cff`](CITATION.cff):
+
+```bibtex
+@misc{chae2026howtouseai,
+  author  = {Chae, Jihun},
+  title   = {how-to-use-ai: an evidence-based guide and Agent Skills for reliable work with AI assistants},
+  year    = {2026},
+  version = {1.2.0},
+  url     = {https://github.com/ji-hun-git/how-to-use-ai}
+}
+```
