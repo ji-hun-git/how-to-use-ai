@@ -2,6 +2,10 @@
 
 [![Validate](https://github.com/ji-hun-git/how-to-use-ai/actions/workflows/validate.yml/badge.svg)](https://github.com/ji-hun-git/how-to-use-ai/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Agent Skills](https://img.shields.io/badge/Agent_Skills-10-blue.svg)](skills/README.md) [![Evals](https://img.shields.io/badge/Evals-with_vs_without-blue.svg)](evals/results/README.md)
 
+<p align="center">
+  <img src="assets/hero.gif" width="100%" alt="how-to-use-ai animated overview: evidence-based Agent Skills, blind evaluation comparing baseline (0/6 hinted) against learning-tutor (6/6 hinted), and trigger pass rate rising from 158/180 to 175/180 with 36/36 control cases unchanged."/>
+</p>
+
 how-to-use-ai is an evidence-based guide and a set of Agent Skills for getting reliable work out of AI assistants. The skills make an assistant ask before it guesses, account for every requirement, cite what it claims, and keep a correct answer when you push back. Every recommendation links to a paper or an official guide, and every skill is tested with and without it.
 
 It works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini and Antigravity CLI, and the ChatGPT, Claude and Gemini apps.
